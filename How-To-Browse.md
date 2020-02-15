@@ -15,7 +15,7 @@ Completed Requirements:
 Group By, Sorting, Global Search, Add Task, Edit Task, Delete Task, Complete and Re-open Task, Input Validation during Adding Or Editing Task, Tabs for Pending and Completed Task, Completed Tasks are Highlighted.
 
 Technologies used:
-Reactjs, useReducer, useContext, useRef, useCallback, useState, useEffect hooks.
+Reactjs, useReducer, useContext, useRef, useCallback, useState, useEffect hooks. Lazy and Suspense loader for code-splitting.
 Styled-Components(CSS-in-JS Framework) to build css styles.
 Styled-system - For responsiveness and modularity of CSS styles using themes/default file.
 
